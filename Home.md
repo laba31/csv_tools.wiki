@@ -1,9 +1,9 @@
 ### Welcome to the csv_tools wiki!
 (under contruction)
 
-**Standart delimiter in these tools not comma, but semicolon.**
-But you can change it.
-I know csv = commna separated values, but reality id diffrent ;-) in my surroundings.
+**Standart delimiter in these tools not comma, but semicolon.**<br>
+But you can change it.<br>
+I know csv = commna separated values, but reality id diffrent ;-) in my surroundings.<br>
 
 <br>
 <br>
