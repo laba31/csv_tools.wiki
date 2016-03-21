@@ -47,5 +47,5 @@ Some examples:
 
 **csv_join**
 
-...reliable substitute join(man 1 join)
+...reliable substitute join(man 1 join)...
 
