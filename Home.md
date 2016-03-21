@@ -3,7 +3,7 @@
 
 **Standart delimiter in these tools not comma, but semicolon.**<br>
 But you can change it.<br>
-I know csv = commna separated values, but reality id diffrent ;-) in my surroundings.<br>
+I know csv = commna separated values, but reality is diffrent ;-) in my surroundings.<br>
 
 <br>
 <br>
