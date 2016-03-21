@@ -46,5 +46,6 @@ Some examples:
 </pre>
 
 **csv_join**
+
 ...reliable substitute join(man 1 join)
 
