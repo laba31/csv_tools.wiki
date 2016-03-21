@@ -44,3 +44,7 @@ Some examples:
 ./csv_display.pl -f id,name,age
 ./csv_display.pl -r name,date,address -i
 </pre>
+
+**csv_join**
+...reliable substitute join(man 1 join)
+
