@@ -4,6 +4,7 @@
 **Standart delimiter in these tools not comma, but semicolon.**<br>
 But you can change it.<br>
 I know csv = commna separated values, but reality is diffrent ;-) in my surroundings.<br>
+All tools ignore the opportunity to have a newline at column.
 
 <br>
 <br>
